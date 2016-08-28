@@ -1,5 +1,5 @@
 ## ¿Qué significa API?
-API son las siglas de *Application Public Interface*, o Interfaz Pública de Programación. Una interfaz en programación (no confundir con la interfaz gráfica de un programa) son las funciones y variables que podemos utilizar de una librería o entorno de programación. En este caso la API de unity son las variables y funciones que se pueden utilizar de este motor de juego desde nuestros programas.
+API son las siglas de *Application Public Interface*, o Interfaz Pública de Programación. Una interfaz en programación (no confundir con la interfaz gráfica de un programa) son las funciones y variables que podemos utilizar de una librería o entorno de programación. En este caso la API de Unity son las variables y funciones que se pueden utilizar de este motor de juego desde nuestros programas.
 
 Todas estas funciones y variables están organizadas en lo que se denominan *clases*. Un clase es una especie de *molde* a partir del que se pueden crear *instancias* (copias) de un objeto. Las *instancias* de una *clase* serán objetos (de programación, no físicos) que tendrán las variables y funciones que están definidas en su clase.
 
@@ -59,31 +59,41 @@ Haciendo click sobre ella, aparecerá en la parte de la derecha la referencia de
 
 También puedes utilizar el panel de búsqueda en la parte superior derecha de la página.
 
-Las dos formas anteriores son las únicas cuando estás consultando la ayuda offline . Puedes consultar esta página aunque no tengas conexión a internet desde el panel de ayuda de Unity: *Help* -> *Scripting Reference*.
+Las dos formas anteriores son las únicas cuando estás consultando la ayuda off-line . Puedes consultar esta página aunque no tengas conexión a internet desde el panel de ayuda de Unity: *Help* -> *Scripting Reference*.
 
 Pero cuando tengas conexión a internet la forma más rápida de encontrar cualquier clase o propiedad es usando google. Escribe el nombre de la clase, propiedad o método que quieres consultar, seguido de Unity, y google te mostrará la página de referencia correspondiente entre los primeros resultados de la búsqueda (normalmente el primero).
 
 
+### Unity llama a las propiedades y métodos de una clase de otra forma
+Es desafortunado, pero los ingenieros de Unity decidieron llamar a propiedades y métodos de otra forma al escribir la documentación.
 
-Cuando *consultes* la referencia de Unity, verás que estas variables y funciones están divididas en varias categorías, que te describo a continuación para que entiendas a que se refieren y cuando se pueden utilizar esas variables o funciones. 
+A continuación os explico a que equivalen los nombres que ellos les ponen a los miembros de una clase, en la jerga estándar que se utiliza para todos los lenguajes de programación.    
 
+Cuando *consultes* la referencia de Unity, verás que las propiedades y métodos de cada clase están divididas en varias categorías.
 
 
 * **Variables**:
-  Son propiedades normales del componente concreto. Por ejemplo, en cualquier script, podemos acceder a las propiedades/variables `transform` o `gameObject` (aparte de otras muchas).
+ 	Son propiedades públicas de la clase. 
 
 * **Public Functions**:
-Son funciones definidas para el objeto/componente particular.
-Ejemplo: En un script está predefinida la función `Invoke()`, que sirve para llamar a una función con cierto retraso.
+	Son los métodos públicos de la clase
 
 
 * **Static Variables**:
-Son variables que están definidas es general objeto general del tipo de variable u objeto.
-Por ejemplo, `Vector3` tiene varias variables de este tipo. Esto quiere decir que para utilizar esas variables no es necesario usar un valor u objeto concreto, se puede utilizar directamente el tipo, u objeto genérico, `Vector3`.
+	Son propiedades estáticas públicas de la clase.
 
 * **Messages**:
-Son nombres que puedes utilizar para definir funciones que actuarán como *listeners* de eventos si existen en tu script. Ejemplos: `Start()`, `Update()`, `OnTriggerEnter()`, etc. 
-
+	Son lo que nosotros llamamos funciones evento. Cada una está asociada con un evento concreto que detecta el motor de Unity. Cuando el evento ocurra, se ejecutará la función del mismo nombre si esta existe en una clase que herede de la que se describe.
+	En realidad son métodos privados de la clase, que el motor busca y ejecuta si existen y cuando se produce el evento.
+	Ejemplos:
+		`Start()`, `Update()`, `OnCollisionEnter()`, etc. en la clase `MonoBehaviour`.
 
 * **Inherited Members**:
-Son miembros del objeto (variables o funciones) que han sido heredados de otro. No vamos a ver en detalle lo que esto significa. A efectos prácticos funcionan y se pueden usar igual que las propiedades y funciones públicas que se acaban de explicar. `GetComponent()` es una función heredada en nuestros scripts y la podemos llamar de forma normal para obtener referencias a los componentes que contenga el gameObject.
+Son miembros de la clase (variables o funciones) que han sido heredados de otra clase. Dentro de esta sección vuelven utilizar las categorías anteriores (*Variables*, *Public Functions* y *Static Variables*). A efectos prácticos se pueden usar exactamente igual que los anteriores y de hecho en esta sección suelen estar algunos de los que más se utilizan, así que no te la saltes cuando estés buscando la propiedad o método apropiado para la tarea que estés intentando realizar.
+
+* **Operators**
+Aquí se encuentran descritos los operadores para los que se pueden utilizar instancias de esta clase como operandos, y como usan. 
+
+Fíjate en que dentro de cada una de estas categorías se encuentran los miembros de la clase correspondiente, y una descripción breve de los mismos. Pero el nombre es un enlace a una página con una descripción más detallada y normalmente algún ejemplo de uso. No dejes de hacer click en ellos.
+
+
