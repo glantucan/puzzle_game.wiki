@@ -1,5 +1,3 @@
-[TOC]
-
 ### Cuando usar un *collider*
 Cuando el gameObject que lo contiene ha de chocar con otros objetos y no atravesarlos o ser atravesado por ellos.	
  
