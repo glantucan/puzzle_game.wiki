@@ -41,10 +41,17 @@ Cuando una clase `hereda` de otra, contendrá todos las propiedades y métodos d
 
 Esto significa que podemos leer y modificar los valores de las propiedades y llamar a las funciones que están definidas en `MonoBehaviour`. Nuestra clase contiene una copia de ellas.
 
-## La referencia de programación de Unity
+Todas estas propiedades y métodos de `MonoBehaviour` están descritas en la página correspondiente de la [Scripting API](https://docs.unity3d.com/ScriptReference/index.html) de Unity.
+
+## La referencia de programación de Unity (Scriptin API)
+En la parte derecha de la [página](https://docs.unity3d.com/ScriptReference/index.html) tienes un ménu expansible con todos los espacios de nombres. Puedes expandir y colapsar secciones clickando en los espacios de nombres:
+![](https://www.filepicker.io/api/file/ftTufsPySUCZKUZGFcQD) 
+![](https://www.filepicker.io/api/file/NGsFTaXWTdybRA9TmVT1)
+
+
 Cuando *consultes* la referencia de Unity, verás que estas variables y funciones están divididas en varias categorías, que te describo a continuación para que entiendas a que se refieren y cuando se pueden utilizar esas variables o funciones. 
 
-Los ejemplos de esta sección se refieren a los objetos de tipo [`MonoBehaviour`](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html). Todos los scripts que creamos son objetos de tipo `MonoBehaviour`
+
 
 * **Variables**:
   Son propiedades normales del componente concreto. Por ejemplo, en cualquier script, podemos acceder a las propiedades/variables `transform` o `gameObject` (aparte de otras muchas).
