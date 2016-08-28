@@ -38,6 +38,6 @@ Teniendo presentes estas definiciones las siguientes tablas resumen cuando se ej
 
 ![](https://www.filepicker.io/api/file/5qBv1Lc3QfqVlcnM7VlE)
 
-#### Para funciones evento de trigger: `OnTriggerEnter`, `OnTriggerStay`, `OnTriggerExit`**
+#### Para funciones evento de trigger: `OnTriggerEnter`, `OnTriggerStay`, `OnTriggerExit`
 
 ![](https://www.filepicker.io/api/file/ouZlYdVjQvGkJR5E1f4Q)
