@@ -1,3 +1,22 @@
+## Parecidos y diferencias entre Triggers y Colliders
+Parecidos y diferencias
+Un ***collider*** define una superficie en la que se detectaran colisiones. Si se detecta una colision, el collider emite el evento `OnCollisionEnter`, durante el tiempo que dura la colisión se emite el evento `OnCollisionStay` en cada fotograma y cuando la colisión termina se emite el evento `OnCollisionExit`.
+
+Además, los colliders son la piedra angular del motor de física de Unity. Son los que hacen que los gameObjects se comporten como objetos sólidos y no se puedan atravesar unos a otros.
+
+
+Un ***trigger***, en cambio, no es sólido, deja que los objetos lo atraviesen y define un volumen en el que si entra otro collider o trigger, se disparará el evento `OnTriggerEnter`, durante el tiempo que dura el contacto se emite el evento `OnTriggerStay` en cada fotograma y cuando deja de solapar con otro collider emite el evento `OnTriggerExit`.
+
+Por tanto, la principal diferencia entre *colliders* y *triggers* es que los primeros son sólidos y no pueden atravesar a otros colliders y los segundos son como  fantasmas que pueden atravesar y ser atravesados por otros colliders y triggers.  
+
+En Unity, *colliders *y *triggers* se añaden utilizando el componente *Collider*. Para que un collider se convierta en un trigger hay que marcar la casilla *isTrigger* del componente en el inspector.
+
+
+![](https://www.filepicker.io/api/file/E619AcI9R0m0R5iRj6jw) **Collider**<br>  
+![](https://www.filepicker.io/api/file/lmOvVzjLQvaiLApecsOk) **Trigger**      
+
+Por defecto *isTrigger* está desactivado y el componente se comporta como un *collider* (izquierda). Si marcamos *isTrigger* el componente se comporta como un *trigger* (derecha).
+
 ### Cuando usar un *collider*
 Cuando el gameObject que lo contiene ha de chocar con otros objetos y no atravesarlos o ser atravesado por ellos.	
  
@@ -11,7 +30,7 @@ void OnCollisionEnter(Collision col) {
 El objecto recibido como parámetro en las funciones evento es siempre un `Collision`. Es importante que conozcas bien la información que llega en ese objeto: puedes ver que propiedades tiene [aquí]( https://docs.unity3d.com/ScriptReference/Collision.html)
 
 ### Cuando usar un *trigger*
-Cuando queremos detectar si un gameObject entra en una determinada zona, y que nuestro programa actue en consecuencia, pero no queremos que choque con nada. 
+Cuando queremos detectar si un gameObject entra en una determinada zona, y que nuestro programa actue en consecuencia, pero queremos que la zona la que ponemos el trigger pueda ser atravesada por otros gameobjects. 
  
 Para detectar cuando esto ocurre deberemos utilizar en este caso los eventos `OnTriggerEnter`, `OnTriggerStay` u `OnTriggerExit`. Por ejemplo:
 ```cs
