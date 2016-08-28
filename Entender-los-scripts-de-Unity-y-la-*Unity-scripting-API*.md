@@ -46,7 +46,8 @@ Todas estas propiedades y métodos de `MonoBehaviour` están descritas en la pá
 ## La referencia de programación de Unity (Scriptin API)
 En la parte derecha de la [página](https://docs.unity3d.com/ScriptReference/index.html) tienes un ménu expansible con todos los espacios de nombres. Puedes expandir y colapsar secciones clickando en los espacios de nombres:
 
-![](https://www.filepicker.io/api/file/ftTufsPySUCZKUZGFcQD)  ![](https://www.filepicker.io/api/file/NGsFTaXWTdybRA9TmVT1)
+
+![](https://www.filepicker.io/api/file/NHilOXjwQ7ev9xhhSjh2)
 
 
 Cuando *consultes* la referencia de Unity, verás que estas variables y funciones están divididas en varias categorías, que te describo a continuación para que entiendas a que se refieren y cuando se pueden utilizar esas variables o funciones. 
