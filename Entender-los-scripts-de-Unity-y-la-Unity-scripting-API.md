@@ -44,10 +44,25 @@ Esto significa que podemos leer y modificar los valores de las propiedades y lla
 Todas estas propiedades y métodos de `MonoBehaviour` están descritas en la página correspondiente de la [Scripting API](https://docs.unity3d.com/ScriptReference/index.html) de Unity.
 
 ## La referencia de programación de Unity (Scriptin API)
-En la parte derecha de la [página](https://docs.unity3d.com/ScriptReference/index.html) tienes un ménu expansible con todos los espacios de nombres. Puedes expandir y colapsar secciones clickando en los espacios de nombres:
+En la parte derecha de la [página](https://docs.unity3d.com/ScriptReference/index.html) tienes un menú expansible con todos los espacios de nombres. Puedes expandir y colapsar secciones clickando en los espacios de nombres:
 
 
 ![](https://www.filepicker.io/api/file/NHilOXjwQ7ev9xhhSjh2)
+
+Si sabes en que *espacio de nombres* o *paquete* está la clase que necesitas consultar puedes utilizar este menú para buscar primero el *espacio de nombres* y luego hacer click en la entrada *Classes* que contiene todas las clases de ese espacio y que está debajo de todos los *sub-espacios de nombres* que contiene. Por ejemplo la clase `MonoBehaviour` está en el espacio `UnityEngine` así que expando ese espacio de nombres y hago scroll hacia abajo hasta encontrar la entrada *Classes*. La expando y busco `MonoBehaviour` (las clases están ordenadas alfabéticamente). 
+
+![](https://www.filepicker.io/api/file/8yS6NiR6QgiXxx7gNWya)
+
+Haciendo click sobre ella, aparecerá en la parte de la derecha la referencia de todas las propiedades y métodos de dicha clase.
+
+> Como ves esta no es una forma muy cómoda de usar la ayuda, pero está muy bien que lo hagas de vez en cuando para que veas la enorme cantidad de clases que hay en el motor de Unity y por qué es necesario que estén organizadas en varios paquetes o espacios de nombres.
+
+También puedes utilizar el panel de búsqueda en la parte superior derecha de la página.
+
+Las dos formas anteriores son las únicas cuando estás consultando la ayuda offline . Puedes consultar esta página aunque no tengas conexión a internet desde el panel de ayuda de Unity: *Help* -> *Scripting Reference*.
+
+Pero cuando tengas conexión a internet la forma más rápida de encontrar cualquier clase o propiedad es usando google. Escribe el nombre de la clase, propiedad o método que quieres consultar, seguido de Unity, y google te mostrará la página de referencia correspondiente entre los primeros resultados de la búsqueda (normalmente el primero).
+
 
 
 Cuando *consultes* la referencia de Unity, verás que estas variables y funciones están divididas en varias categorías, que te describo a continuación para que entiendas a que se refieren y cuando se pueden utilizar esas variables o funciones. 
