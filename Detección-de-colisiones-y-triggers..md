@@ -34,12 +34,10 @@ En base a lo anterior se definen tres tipos de **Collider** o **Trigger** :
 Teniendo presentes estas definiciones las siguientes tablas resumen cuando se ejecutan las funciones evento en ambos gameObject implicados.
 
 <br>
-#### Para funciones evento de colisión:
-**`OnCollisionEnter`, `OnCollisionStay` y `OnCollisionExit`**
+#### Para funciones evento de colisión: `OnCollisionEnter`, `OnCollisionStay`, `OnCollisionExit`
 
 ![](https://www.filepicker.io/api/file/5qBv1Lc3QfqVlcnM7VlE)
 
-#### Para funciones evento de trigger: 
-**`OnTriggerEnter`, `OnTriggerStay` u `OnTriggerExit`**
+#### Para funciones evento de trigger: `OnTriggerEnter`, `OnTriggerStay`, `OnTriggerExit`**
 
 ![](https://www.filepicker.io/api/file/ouZlYdVjQvGkJR5E1f4Q)
