@@ -1,0 +1,8 @@
+## *Tokens* o símbolos. Como lee el compilador nuestros programas.
+Para que todo lo anterior funcione el compilador tiene que ser capaz de reconocer secuencias de caracteres específicos en los programas de forma que pueda distinguir lo que es un valor, de lo que es un operador, de lo que es una variable, etc.
+Sin entrar en mucho detalle podemos ver como el compilador despieza una sentencia tan sencilla como esta:
+![](https://www.filepicker.io/api/file/xCAKlf1wRIKLKLOZViIA)
+
+A estas alturas ya hemos escrito sentencias mucho más complejas que esta y espero que comprendas que es fundamental para que el compilador no de errores que sepamos escribir los símbolos de nuestras sentencias correctamente y en orden. Esta sección pretende ayudarte a hacerlo explicándote cuales son los símbolos básicos que entiende el compilador y algunas de las reglas que debemos seguir (las más importantes) para que las interprete correctamente.
+
+La descripción de los símbolos que sigue no es completa, ni están todos los símbolos que hay, ni todos los significados posibles de cada uno de ellos. Igual que cuando aprendemos un nuevo idioma no podemos asimilar todas las reglas del mismo de una vez, es prácticamente imposible hacer lo propio con un lenguaje de programación. Así que no consideres lo siguiente como algo escrito en piedra, el significado de algunos símbolos depende del contexto, así que permanece atento/a cuando leas código de otros. Muchas veces, igual que en cualquier idioma humano, el significado de un símbolo se puede deducir por el contexto.
