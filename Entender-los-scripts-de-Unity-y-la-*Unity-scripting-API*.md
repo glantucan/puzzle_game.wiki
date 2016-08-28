@@ -35,9 +35,11 @@ public class Player : MonoBehaviour {
 ```
 Esto es la declaración de la clase de nuestro script. Un script define una clase de objeto. Cuando arrastramos el script a un gameobject y se crea un componente con él, ese componente es una *instancia* de la clase que contiene el script. Podemos crear muchas "copias" o instancias de un script. Cada una de ellas contendrá todas las propiedades y métodos que definamos en la clase. Cada una de ellas puede tener valores diferentes almacenados en esas propiedades.
 
-Así, la clase que estamos creando se llama `Player`. Y esta clase `hereda` `de `MonoBehaviour`, o lo que es lo mismo: `extiende` la clase `MonoBehaviour`. Esto es lo que significa `: MonoBehaviour`.
-Cuando una clase `hereda` de otra, contendrá todos las propiedades y métodos definidos en la original. Por tanto, nuestra clase `Player`contendrá todas las propiedades y métodos definidos en `MonoBehaviour` aunque no se vean en nuestro código.
-Esto significa que podemos leer y modificar los valores de esas propiedades y llamar a esas funciones que están definidas en `MonoBehaviour`. 
+Así, la clase que estamos creando se llama `Player`. Y esta clase `hereda` de `MonoBehaviour`, o lo que es lo mismo: `Player` *extiende* la clase `MonoBehaviour`. Esto es lo que significa `: MonoBehaviour`.
+
+Cuando una clase `hereda` de otra, contendrá todos las propiedades y métodos definidos en la original. Por tanto, nuestra clase `Player` contendrá todas las propiedades y métodos definidos en `MonoBehaviour` aunque no se vean en nuestro código, más las propiedades y métodos que definamos nosotros, por eso se dice que *extiende* a `MonoBehaviour`.
+
+Esto significa que podemos leer y modificar los valores de las propiedades y llamar a las funciones que están definidas en `MonoBehaviour`. Nuestra clase contiene una copia de ellas.
 
 ## La referencia de programación de Unity
 Cuando *consultes* la referencia de Unity, verás que estas variables y funciones están divididas en varias categorías, que te describo a continuación para que entiendas a que se refieren y cuando se pueden utilizar esas variables o funciones. 
