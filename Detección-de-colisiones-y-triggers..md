@@ -42,7 +42,9 @@ Teniendo presentes estas definiciones las siguientes tablas resumen cuando se ej
 | Collider Estático   | &nbsp;					| <i class="icon-ok"></i> |  &nbsp;                 |
 | Collider Dinámico   | <i class="icon-ok"></i> | <i class="icon-ok"></i> |	<i class="icon-ok"></i> |
 | Collider Cinemático |  &nbsp;                 | <i class="icon-ok"></i> |  &nbsp;                 |
-<div class="table-caption" style="width:400px">**Tabla resumen eventos de colisión**:  que colliders reciben eventos de colisión según su tipo y el del tipo del collider con el que colisionan. No se incluyen los triggers porque estos no disparan eventos de colisión.</div>
+<div class="table-caption" style="width:400px">
+**Tabla resumen eventos de colisión**:  que colliders reciben eventos de colisión según su tipo y el del tipo del collider con el que colisionan. No se incluyen los triggers porque estos no disparan eventos de colisión.
+</div>
 
 **`OnCollisionEnter`, `OnCollisionStay` y `OnCollisionExit`**
 
