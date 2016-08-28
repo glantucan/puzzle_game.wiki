@@ -1,0 +1,58 @@
+## ¿Qué significa API?
+API son las siglas de *Application Public Interface*, o Interfaz Pública de Programación. Una interfaz en programación (no confundir con la interfaz gráfica de un programa) son las funciones y variables que podemos utilizar de una librería o entorno de programación. En este caso la API de unity son las variables y funciones que se pueden utilizar de este motor de juego desde nuestros programas.
+
+Todas estas funciones y variables están organizadas en lo que se denominan *clases*. Un clase es una especie de *molde* a partir del que se pueden crear *instancias* (copias) de un objeto. Las *instancias* de una *clase* serán objetos (de programación, no físicos) que tendrán las variables y funciones que están definidas en su clase.
+
+## Creando scripts en Unity
+Cuando creamos un script en Unity, por defecto vemos en el editor lo siguiente:
+```cs
+using UnityEngine;
+using System.Collections;
+
+public class Player : MonoBehaviour {
+	// Use this for initialization
+	void Start () {
+	
+	}
+
+	// Update is called once per frame
+	void Update () {
+	
+	}
+}
+```
+Las dos primeras líneas:
+```
+using UnityEngine;
+using System.Collections;
+```
+Indican que *espacios de nombres* va a utilizar nuestro script. Las clases de Unity están organizadas en *espacios de nombres* o paquetes, porque son un montón, y no tiene sentido incluir todo ese código en nuestro juego si no lo estamos usando. Por eso, cada vez que creamos un script de Unity, debemos usar sólo los paquetes que contienen las clases que necesitamos.
+Si usamos una clase que no hemos incluido el compilador dará un error, diciendo que no encuentra esa clase. 
+
+La siguiente línea de código dice:
+```cs
+public class Player : MonoBehaviour {
+```
+## La referencia de programación de Unity
+Cuando *consultes* la referencia de Unity, verás que estas variables y funciones están divididas en varias categorías, que te describo a continuación para que entiendas a que se refieren y cuando se pueden utilizar esas variables o funciones. 
+
+Los ejemplos de esta sección se refieren a los objetos de tipo [`MonoBehaviour`](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html). Todos los scripts que creamos son objetos de tipo `MonoBehaviour`
+
+* **Variables**:
+  Son propiedades normales del componente concreto. Por ejemplo, en cualquier script, podemos acceder a las propiedades/variables `transform` o `gameObject` (aparte de otras muchas).
+
+* **Public Functions**:
+Son funciones definidas para el objeto/componente particular.
+Ejemplo: En un script está predefinida la función `Invoke()`, que sirve para llamar a una función con cierto retraso.
+
+
+* **Static Variables**:
+Son variables que están definidas es general objeto general del tipo de variable u objeto.
+Por ejemplo, `Vector3` tiene varias variables de este tipo. Esto quiere decir que para utilizar esas variables no es necesario usar un valor u objeto concreto, se puede utilizar directamente el tipo, u objeto genérico, `Vector3`.
+
+* **Messages**:
+Son nombres que puedes utilizar para definir funciones que actuarán como *listeners* de eventos si existen en tu script. Ejemplos: `Start()`, `Update()`, `OnTriggerEnter()`, etc. 
+
+
+* **Inherited Members**:
+Son miembros del objeto (variables o funciones) que han sido heredados de otro. No vamos a ver en detalle lo que esto significa. A efectos prácticos funcionan y se pueden usar igual que las propiedades y funciones públicas que se acaban de explicar. `GetComponent()` es una función heredada en nuestros scripts y la podemos llamar de forma normal para obtener referencias a los componentes que contenga el gameObject.
