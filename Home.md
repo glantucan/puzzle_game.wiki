@@ -1,17 +1,17 @@
 Welcome to the puzzle_game wiki! Oh yeah!
 ## Test
 ### Tema 0: Repaso
-<!-- .element: class="head-left" -->
+
 ### Contenidos 
-<!-- .element: class="head-right" -->
+
 <p><br></p>
 
 ----
 
 ### Tema 0: Repaso
-<!-- .element: class="head-left" -->
+
 ### 0.0.- Mecánicas de juego. 
-<!-- .element: class="head-right" -->
+
 <p><br></p>
 
 ## Un paseo por las mecánicas del juego
@@ -26,9 +26,9 @@ Welcome to the puzzle_game wiki! Oh yeah!
 ----
 
 ### Tema 0: Repaso
-<!-- .element: class="head-left" -->
+
 ### 0.1.-Preparar el proyecto
-<!-- .element: class="head-right" -->
+
 <p><br></p>
 
 ## Organización del proyecto
@@ -54,9 +54,9 @@ Borra lo que haya dentro de esa carpeta previamente.
 ----
 
 ### Tema 0: Repaso
-<!-- .element: class="head-left" -->
+
 ### 0.2.- GameObjects y Componentes
-<!-- .element: class="head-right" -->
+
 <p><br></p>
 
 ## GameObjects y Componentes
@@ -76,9 +76,9 @@ Borra lo que haya dentro de esa carpeta previamente.
 ----
 
 ### Tema 0: Repaso
-<!-- .element: class="head-left" -->
+
 ### 0.3.- Scripts y MonoBehaviour
-<!-- .element: class="head-right" -->
+
 <p><br></p>
 
 ### Primero vamos a hacer las cosas mal.
@@ -102,9 +102,9 @@ Borra lo que haya dentro de esa carpeta previamente.
 ---
 
 ### Tema 0: Repaso
-<!-- .element: class="head-left" -->
+
 ### 0.3.- Scripts y MonoBehaviour
-<!-- .element: class="head-right" -->
+
 <p><br></p>
 
 ### Creando el componente `Player`
@@ -113,8 +113,5 @@ Borra lo que haya dentro de esa carpeta previamente.
 2. Poned `Player` como nombre
 3. El nombre de la clase coincide con el nombre del archivo. 
 **Esto debe cumplirse siempre**. Si no el script no funcionará.
-4. <!-- .element: class="fragment" --> Arrastrad el script de su carpeta en Assets/Scripts al gameobject *Player* 
+4.  Arrastrad el script de su carpeta en Assets/Scripts al gameobject *Player* 
 
-
-Hi man! 
-<!-- .element: class="fragment" -->
