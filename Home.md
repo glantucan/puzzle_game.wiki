@@ -1,6 +1,5 @@
 Welcome to the puzzle_game wiki! Oh yeah!
 ## Test
-
 ### Tema 0: Repaso
 <!-- .element: class="head-left" -->
 ### Contenidos 
@@ -35,6 +34,7 @@ Welcome to the puzzle_game wiki! Oh yeah!
 ## Organización del proyecto
  
 Podéis descargar el proyecto [aquí](https://github.com/glantucan/puzzle_game/archive/00_BareProject.zip).
+
 * Colocación ventanas de Unity (y guardado). 
 
 * Nombres de carpetas y archivos en `Assets`.  
@@ -44,9 +44,9 @@ Podéis descargar el proyecto [aquí](https://github.com/glantucan/puzzle_game/a
 * Configuración para trabajar con MonoDevelop.
 
   * Descarga [este archivo](https://drive.google.com/open?id=0B97mmF9E10p3SUVCQm9yXy03YXM).
-  
+
   * Descomprímelo en una carpeta temporal.
-  
+
   * Copia las carpetas que hay dentro a `c:\\Users\your_user_name\AppData\Roaming\MonoDevelop-Unity-5.0`.  
 Borra lo que haya dentro de esa carpeta previamente.
 
@@ -113,4 +113,8 @@ Borra lo que haya dentro de esa carpeta previamente.
 2. Poned `Player` como nombre
 3. El nombre de la clase coincide con el nombre del archivo. 
 **Esto debe cumplirse siempre**. Si no el script no funcionará.
-4. Arrastrad el script de su carpeta en Assets/Scripts al gameobject *Player* 
+4. <!-- .element: class="fragment" --> Arrastrad el script de su carpeta en Assets/Scripts al gameobject *Player* 
+
+
+Hi man! 
+<!-- .element: class="fragment" -->
