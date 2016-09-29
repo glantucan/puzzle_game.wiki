@@ -76,7 +76,7 @@ Ejemplos: `;`, `,`, `{`, `}`, ...
 ## T 
 
 ### Token: 
-Ver [Símbolo](#Símbolo)
+Ver [Símbolo](#símbolo)
 
 
 ## U 
