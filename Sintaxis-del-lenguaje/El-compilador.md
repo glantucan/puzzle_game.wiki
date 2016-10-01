@@ -1,6 +1,5 @@
 
-<img align="right"  width="410" src="http://i.imgur.com/xG4aJpY.gif" > <img align="right" width="249" src="http://i.imgur.com/kPC67v2.gif" >  
-
+<img align="right" width="248" src="http://i.imgur.com/kPC67v2.gif" >  <img align="right"  width="410" src="http://i.imgur.com/xG4aJpY.gif" > 
 Ahora que ya has tecleado tus primeros programas en C# para Unity, el compilador para ti debe de ser ese señor implacable y molesto que te impide avanzar en tu programa cuando encuentra un error y que además no te da muchas pistas de que es lo que tienes que arreglar.
 Estos textos pretenden que entiendas por qué este señor tiene que ser tan implacable y críptico en sus mensajes, y que entendiendo sus razones, escribas mejores programas que tengan más probabilidades de obtener su aprobación.
 
