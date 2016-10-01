@@ -1,8 +1,8 @@
-* [Sintaxis del lenguaje C#](./Sintaxis-del-lenguaje/)
+* Sintaxis del lenguaje C#
   * [Qué es un programa. El compilador](./El-compilador)
   * [Sentencias y expresiones](./Sentencias)
   * [Tokens o símbolos. Palabras, signos de puntuación](./Tokens)
-  * [Estructuras de programación básicas]()
+  * Elementos y estructuras de programación básicas
     * [Variables](./Variables)
   * [Clases, propiedades y métodos]()
 * Unity
