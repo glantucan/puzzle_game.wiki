@@ -1,12 +1,12 @@
 
-<img align="left" width="500" src="http://i.imgur.com/kPC67v2.gifv" > Ahora que ya has tecleado tus primeros programas en C# para Unity, el compilador para ti debe de ser ese señor implacable y molesto que te impide avanzar en tu programa cuando encuentra un error y que además no te da muchas pistas de que es lo que tienes que arreglar.
+<img align="left" width="400" src="http://i.imgur.com/kPC67v2.gif" > Ahora que ya has tecleado tus primeros programas en C# para Unity, el compilador para ti debe de ser ese señor implacable y molesto que te impide avanzar en tu programa cuando encuentra un error y que además no te da muchas pistas de que es lo que tienes que arreglar.
 Estos textos pretenden que entiendas por qué este señor tiene que ser tan implacable y críptico en sus mensajes, y que entendiendo sus razones, escribas mejores programas que tengan más probabilidades de obtener su aprobación.
 
 No hace falta tener todos estos conceptos claros para empezar a programar. Igual que no hace falta saber que es un complemento indirecto para empezar a hablar e incluso escribir. Sin embargo, a medida que avanzamos y queremos  hacer programas más complejos veremos que estamos limitados sin todos estos conceptos, igual que lo está un guionista que no sabe escribir buenos diálogos o utilizar una elipsis cuando es apropiado.
 
 Probablemente lo que sigue te parezca muy abstracto, pero aunque no lo entiendas todo es importante que lo intentes. Es más como, sé que probablemente no lo consigas a la primera, te pido que lo leas una vez, lo dejes reposar, y después de un tiempo practicando con Unity, vuelvas a leerlo, verás que entiendes más cosas que la primera vez. 
 
-<img align="left" width="256" src="http://i.imgur.com/1ZBBPSZ.gifv" > Hay conceptos que cuesta trabajo entender de una sola vez. Pero poco a poco van calando, y sólo después de volver a la carga varias veces dejan de resistirse. Algo hace click en nuestro cerebro y de repente entendemos un montón de cosas que no entendíamos antes. Es ese momento "Eureka!" el que los programadores más disfrutamos, así que te animo a perseguirlo con ahínco. Merece la pena.
+<img align="left" width="256" src="http://i.imgur.com/1ZBBPSZ.gif" > Hay conceptos que cuesta trabajo entender de una sola vez. Pero poco a poco van calando, y sólo después de volver a la carga varias veces dejan de resistirse. Algo hace click en nuestro cerebro y de repente entendemos un montón de cosas que no entendíamos antes. Es ese momento "Eureka!" el que los programadores más disfrutamos, así que te animo a perseguirlo con ahínco. Merece la pena.
 
 ## El lenguaje del procesador
 <a title="By SimonTrew (Own work) [Public domain or Public domain], via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File%3A3700PunchCard2.jpg">
