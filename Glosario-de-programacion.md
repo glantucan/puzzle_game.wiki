@@ -21,11 +21,20 @@
 
 ## I 
 
+### Identificador
+(Ver explicación en [Símbolo](#símbolo-token)).
+
 ## J 
 
 ## K 
+### Keyword
+Palabra clave (Ver explicación en [Símbolo](#símbolo-token)).
+
 
 ## L 
+
+### Literal
+(Ver explicación en [Símbolo](#símbolo-token)).
 
 ## M 
 
@@ -33,11 +42,18 @@
 
 ## O 
 
+### Operador
+(Ver explicación en [Símbolo](#símbolo-token)).
+
 ## P 
 
 ## Q 
 
 ## R 
+
+
+### Referencia
+Ver [Valores y referencias](#valores-y-referencias)).
 
 ## S 
 
@@ -57,6 +73,7 @@ Por ejemplo, en:
   int edad = 25;
   ```
 La palabra `edad` es el identificador que se ha inventado para dar nombre a la variable que se utiliza para guardar la edad de un personaje. 
+Para que un identificador sea válido **no** debe empezar por un número o caracter especial (con excepción del guión bajo `_`).
 * **Operadores**:
 Tienen, como las palabras clave, un significado específico dentro del lenguaje pero además, como su nombre indica, realizan operaciones sobre uno o más valores y producen como resultado otro valor.
 Ejemplos: `+`, `-`, `.`, ...  
@@ -75,6 +92,46 @@ Ejemplos: `;`, `,`, `{`, `}`, ...
 
 ## T 
 
+### Tipo de variable
+Determina el [tipo de valores](#tipo-de-valor) que se pueden asignar a una variable. Aunque en C# no es necesario especificarlo en la sentencia de declaración de la variable, conviene hacerlo, porque asé el compilador nos alertará cuando estemos intentando asignar un valor que no se compatible con el tipo de variable.
+
+Cuando el valor de una variable es [primitivo](#valor-primitivo) la variable contiene una copia del valor.
+Cuando el valor de una variable *es un objeto* en realidad lo que contiene la variable es una [referencia](#referencia) a ese objeto. 
+
+### Tipo de valor
+Los valores se clasifican en tipos para hacer un uso eficiente de la memoria, que el compilador pueda detectar si una asignación a una variable es correcta y también que el programador pueda definir sus propias estructuras o clases de información.
+
+Los valores en un programa pueden de los tipos [predefinidos por el lenguaje](#tipos-predefinidos), que se corresponden con los tipos simples más utilizados: números, cadenas de texto, booleanos, ...
+La mayoría de los valores predefinidos se pueden expresar de forma literal (`"Hola mundo"`, `5`, `3.1415F`, `true`, ...). 
+
+El programador también puede crear sus propios tipos de valor. La forma más habitual de hacerlo es crear una [clase](#clase). La clase estará compuesta de [propiedades](#propiedad) de tipos predefinidos u otros tipos creados por el programador y métodos o funciones que especifican las operaciones que se pueden realizar con los valores de este nuevo tipo. 
+
+
+Por otro lado los tipos de valor se clasifican en **tipos valor** y **tipos referencia** (Ver [Valores y Referencias](#valor-y-referencia)). Esta distinción es muy importante porque afecta a como se comportan al copiarlos o pasarlos como argumento de una función.
+
+
+### Tipos predefinidos
+Son los tipos de valor más simples que se pueden utilizar en un programa (números, cadenas de texto, booleanos, ...) y ya están predefinidos en el lenguaje de programación. Los más comunes son:
+
+* Números: En total, hay nueve tipos de números, pero los que vamos a utilizar son dos:
+  * `int`:  
+  Puede expresar valores de los números enteros positivos, negativos y el cero.
+  * `float`:
+  Puede expresar valores de números decimales, positivos, negativos y el cero.
+* Texto:
+  * `char`:  
+  Puede expresar valores de un sólo caracter de texto. Para escribir un valor de este tipo de forma literal hay que rodearlo con comillas simples. Ejemplo: `'h'`
+  * `string`:
+  Expresa cadenas de texto con varios caracteres. Para escribir un valor de este tipo de forma literal hay que rodearlo con dobles comillas. Ejemplo: `"Hola mundo!"`
+
+* Lógica (se usan sobre todo en condicionales):
+  * `bool`:  
+  Sólo puede expresar dos valores: `true` (verdadero) y `false` (falso).
+  
+
+
+
+
 ### Token: 
 Ver [Símbolo](#símbolo-token)
 
@@ -82,6 +139,87 @@ Ver [Símbolo](#símbolo-token)
 ## U 
 
 ## V 
+
+### Valor
+Es una pieza de información completa. En un programa se puede expresar de forma [literal](#literal), a través de una variable que lo contenga, de una expresión que al computarse produzca el valor, o de una llamada a una función que lo devuelva.
+Los valores se clasifican en [tipos](#tipo-de-valor).
+
+
+### Valores y Referencias
+Cuando distinguimos entre *valores* y *referencias* nos referimos a que un valor es el dato en sí que se está almacenando en la memoria y una referencia es un enlace o puntero al dato. Por defecto hay ciertos tipos de valor que siempre serán valores, mientras que para otros siempre manejaremos una referencia al valor propiamente dicho.
+
+Los valores *tipo-valor* se copian al asignarlos a una variable. Por ejemplo:
+```cs
+int a = 5;
+int b = 5;
+```
+Aunque coloquialmente decimos que `a` y `b` tienen el mismo valor, en memoria son dos valores diferentes que contienen el mismo dato, un 5.
+Si asignamos el valor de `a` a `b`, copiamos el valor de `a` en la variable `b`. 
+```cs
+int a = 5;
+int b = a;
+```
+Ahora existe dos copias del dato `5`, la asignada a `a` y la asignada a `b`. Si modificamos el valor de `b`, el de `a` permanece inalterado:
+```cs
+int a = 5;
+int b = a;
+Debug.Log(a); // -> 5
+Debug.Log(b); // -> 5
+
+b = 10;
+Debug.Log(a); // -> 5
+Debug.Log(b); // -> 10
+
+```
+En realidad esto es lo que uno espera, pero es importante recalcarlo para compararlo con lo que ocurre con los valores *tipo-referencia*.
+
+Sin embargo los valores *tipo-referencia* no se copian al asignarlos a una variable, se copia sólo la referencia. En C#, las instancias de cualquier clase son valores *tipo-referencia*. Los gameobjects en Unity son instancias de una clase. Por ejemplo:
+```cs
+GameObject goA = this.gameobject;
+GameObject goB = this.gameobject;
+```
+Las variables `goA` y `goB` contienen una referencia al mismo gameobject. Aunque intentamos copiar `goA` en `goB`:
+```cs
+GameObject goA = this.gameObject;
+GameObject goB = goA;
+```
+sólo existe una instancia de ese gameobject. Lo que hemos copiado es la referencia al mismo. 
+
+Esta distinción entre valor y referencia puede parecer banal, pero no lo es. En algunos casos no hay diferencia al trabajar con referencias:
+```cs
+GameObject goA = this.gameObject;
+GameObject goB = goA;
+Debug.Log(goA.name); // -> "player"
+Debug.Log(goA.name); // -> "player"
+```
+Pero si intentamos cambiar nombre del gameobject almacenado en `goB` sin cambiar el nombre del gameobject almacenado en `goA`nos daremos cuenta de la diferencia:
+```cs
+GameObject goA = this.gameObject;
+GameObject goB = goA;
+Debug.Log(goA.name); // -> "player"
+Debug.Log(goA.name); // -> "player"
+
+goB.name = "Pepe";
+Debug.Log(goA.name); // -> "Pepe"
+Debug.Log(goA.name); // -> "Pepe"
+```
+Los dos gameobjects acaban teniendo el mismo nobre porque en realidad no hay dos gameobjects, hay dos referencias al mismo gameobject.
+
+Esta distinción se introdujo originalmente en los lenguajes de programación para ahorrar memoria. Ciertos tipos de dato, especialmente los definidos por el programador con una clase, pueden llegar a ocupar una memoria considerable, y por eso no se copia el valor sino su referencia al valor (que internamente se representa con un número, ya que se corresponde con una dirección de memoria).
+
+En C# todos los [tipos de valor predefinidos](#tipos-predefinidos) que vamos a utilizar son *tipo-valor*.
+Sin embargo, cuando crees una clase, todos los objetos o instancias de la misma serán valores *tipo-referencia*. También casi todos objetos de la API de Unity son *tipo-referencia*. Si quisieramos realizar una copia completa del objeto, tendríamos que crear una nueva instancia y copiar una por una todas sus propiedades. De todos modos, no es habitual tener que hacer esto. Cuando lo es la API de Unity proporciona una función que permite clonar el objeto, como en el caso de `GameObject.Instantiate()`.
+
+#### Objetos *tipo-valor* definidos con `struct`
+Aunque no vamos a estudiar como se hace en este curso, existen formas de crear objetos *tipo-valor*. Por ejemplo, los `Vector3` de Unity son *tipo-valor*, porque el tipo `Vector3` se ha definido como una *estructura* usando  `struct` en lugar de usando `class`. 
+
+![](http://i.imgur.com/oocSC2H.png)
+
+Por eso los vectores sí que se pueden copiar. Y aunque no sepas como crear estructuras, conviene que te fijes en la documentación de Unity si un tipo de objeto está definido con `struct` para saber si se pueden copiar y como se van a comportar sus copias.
+
+### Variable
+Es un contenedor de información al que el programador puede asignar valores y que el programa puede modificar a lo largo de su ejecución. Internamente este contenedor se corresponde con un espacio en la memoria del computador. 
+Tiene un [identificador](#identificador) o nombre que se puede utilizar para referirse a su valor actual en cualquier momento y un [tipo](#tipo-de-variable) que determina el tipo de información que puede contener.
 
 ## W 
 
