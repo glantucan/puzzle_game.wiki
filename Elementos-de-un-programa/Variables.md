@@ -10,7 +10,7 @@ float strength;
 string name;
 ```
 
-Para definir una variable hay que especificar su **tipo** y un identificador o nombre de variable, que es el que nos va a permitirnos referirnos a su valor más adelante en el programa.
+Para definir una variable hay que especificar su **tipo** y un identificador o nombre de variable, que es el que nos va a permitir referirnos a su valor más adelante en el programa.
 
 Cuando asignemos un valor a una variable (ver más adelante) el tipo de valor y el tipo definido para la variable deben coincidir.
 
@@ -88,12 +88,96 @@ Aunque los mensajes del compilador no sean muy claros para ti, debes leerlos sie
 ## Ámbito de una variable (*scope*)
 Para evitar que todas las variables sean accesibles desde todas las partes de nuestros programas, los lenguajes de programación definen lo que se denominan *reglas de ámbito*.
 
-En C#, de una forma muy simplificada, se puede decir que el ámbito de las variables alcanza sólo al bloque en el que han sido definidas. Recuerda que un bloque, son las líneas de código que hay entre dos llaves (`{`, `}`), es decir las variables definidas dentro de una función, sólo están accesibles (tanto para leer su calor como para modificarlo) dentro de las llaves que delimitan la función.
+En C#, de una forma muy simplificada, se puede decir que el ámbito de las variables alcanza sólo al bloque en el que han sido definidas. Recuerda que un bloque, son las líneas de código que hay entre dos llaves (`{`, `}`). 
+Por ejemplo, las variables definidas dentro de una función, sólo están disponibles (tanto para leer su valor como para modificarlo) dentro de las llaves que delimitan la función.
+```cs
+using UnityEngine;
+using System.Collections;
 
-Lo mismo ocurre con las variables definidas dentro de un condicional o un bucle.
+public class ScopeExample : MonoBehaviour {
+
+	// Use this for initialization
+	void Start () {
+		int lives = 3;
+
+	}
+	
+	// Update is called once per frame
+	void Update () {
+		lives = lives - 1;
+	}
+}
+```
+Este programa produce el siguiente error:
+```
+Assets/NewBehaviourScript.cs(14,25): error CS0103: The name `lives' does not exist in the current context
+```
+Porque desde la función `Update` no se puede acceder al ámbito de otra función, en este caso 'Start' que es donde está definida la variable `lives`.
+
+Lo mismo ocurre con las variables definidas dentro de un condicional o un bucle. Sólo son accesibles desde dentro de las llaves que los delimitan. 
 
 Sin embargo, si una variable ha sido definida al principio del bloque de una función y más adelante (dentro de la misma función) hay un bucle, la variable es accesible desde dentro del bucle, porque es un bloque anidado dentro del que ha definido la variable.
 
-[ ] **Poner ejemplos** 
+<img align="right" width="200" src="http://i.imgur.com/eSixLN1.png"</img></div>
+```cs
+void Start() {
+	int counter = 0;
+	while (counter < 10) {
+		Debug.Log(counter);
+		counter = counter + 1;
+	}
+}
+```
+Cuando anidamos un bloque de código dentro de otro, en este caso el bucle `while` dentro de la función `Start`, el ámbito del bloque *padre* es accesible desde el bloque *hijo*.
 
-### No se puede definir la misma variable dos veces en el mísmo ámbito
+Entre los ámbitos de las variables se establece la misma relación jerárquica que entre los bloques de código.
+
+Cuando queremos declarar una variable que sea accesible desde todos las funciones de una clase, debemos declararla dentro de la clase, pero fuera de todas las funciones (normalmente se hace al principio de la clase). De este modo, la variable estará definida en el ámbito de la clase, y como las funciones están todas dentro de ella, podrán acceder a la variable porque pueden acceder al ámbito de su *madre*.
+
+```cs
+using UnityEngine;
+using System.Collections;
+
+public class PropertyExample : MonoBehaviour {
+	
+	int lives;
+
+	void Start () {
+		lives = 3;
+	}
+	
+	void Update () {
+		lives = lives - 1;
+	}
+}
+```
+A las variables declaradas de esta manera se les suele llamar **propiedades** o **atributos** de la clase.
+
+### No se puede definir la misma variable dos veces en el mismo ámbito
+No es habitual cometer este error, pero puede ocurrir cuando trabajamos en un programa largo y tenemos mucho código dentro del mismo bloque, por un simple descuido.
+```cs
+void Start() {
+	int counter = 0;
+	while (counter < 10) {
+		Debug.Log(counter);
+		counter = counter + 1;
+	}
+	int counter = 0;
+}
+```
+El código anterior producirá el siguiente error:
+```
+Assets/NewBehaviourScript.cs(13,21): error CS0128: A local variable named `counter' is already defined in this scope
+```
+Si nuestro objetivo es devolver a `counter` su valor inicial tendríamos que escribir:
+```cs
+void Start() {
+	int counter = 0;
+	while (counter < 10) {
+		Debug.Log(counter);
+		counter = counter + 1;
+	}
+	counter = 0;
+}
+```
+Las variables sólo pueden ser definidas una vez dentro del mismo ámbito. Una vez definidas podemos cambiar o leer su valor tantas veces como queramos.
