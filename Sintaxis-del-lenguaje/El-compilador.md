@@ -22,7 +22,7 @@ Es importante que entiendas, al menos a un nivel básico, como funcionan. Ese co
 Los compiladores son maquinarias muy complejas y trabajan a muchos niveles de abstracción. Nosotros vamos a ver por encima tres de esos niveles.
 
 ## Los niveles de abstracción de un lenguaje de programación
-
+![](http://i.imgur.com/xcZD4qn.gif)
 El primero tiene que ver con como separa el conjunto de nuestro código en pequeñas piezas que es capaz de catalogar y procesar. 
 Si lo comparamos con un lenguaje humano este paso se parecería al análisis morfológico de una frase en inglés o en español. Es decir, identificar los signos de puntuación, las palabras del lenguaje y cuales de esas palabras son adjetivos, sustantivos o verbos. 
 En este paso, el compilador identifica lo que llamamos [símbolos](./Glosario-de-programacion#símbolo-token) (o tokens, en inglés) utilizados en el programa. 
@@ -33,5 +33,3 @@ El símil no es perfecto, pero aquí el compilador identifica las estructuras b�
 Por último, podemos comparar un programa en su conjunto con una obra literaria. Un escritor utilizará numerosos recursos estilísticos para construir la trama de su novela: descripciones, diálogos, metáforas, elipsis, etc. El equivalente a estos recursos de expresión son lo que llamamos estructuras de programación: Condicionales, bucles, funciones, clases y objetos, etc.
 
 Los tres niveles están interrelacionados y no es fácil entender uno sin conocer los otros. Así que te recomiendo que hagas una primera lectura sin pararte demasiado. Cuando llegues al final tendrás una imagen global que te permitirá rellenar las lagunas que hayan quedado en una segunda lectura.
-
-![](http://i.imgur.com/xcZD4qn.gif)
