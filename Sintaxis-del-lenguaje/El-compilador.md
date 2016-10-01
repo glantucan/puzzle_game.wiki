@@ -6,7 +6,7 @@ No hace falta tener todos estos conceptos claros para empezar a programar. Igual
 
 Probablemente lo que sigue te parezca muy abstracto, pero aunque no lo entiendas todo es importante que lo intentes. Es más como, sé que probablemente no lo consigas a la primera, te pido que lo leas una vez, lo dejes reposar, y después de un tiempo practicando con Unity, vuelvas a leerlo, verás que entiendes más cosas que la primera vez. 
 
-<img align="left"  width="400" src="http://i.imgur.com/z6mtQYw.gif" > Hay conceptos que cuesta trabajo entender de una sola vez. Pero poco a poco van calando, y sólo después de volver a la carga varias veces dejan de resistirse. Algo hace click en nuestro cerebro y de repente entendemos un montón de cosas que no entendíamos antes. Es ese momento "Eureka!" el que los programadores más disfrutamos, así que te animo a perseguirlo con ahínco. Merece la pena.
+<img align="left"  width="400" src="http://tclhost.com/clya4nh.gif" > Hay conceptos que cuesta trabajo entender de una sola vez. Pero poco a poco van calando, y sólo después de volver a la carga varias veces dejan de resistirse. Algo hace click en nuestro cerebro y de repente entendemos un montón de cosas que no entendíamos antes. Es ese momento "Eureka!" el que los programadores más disfrutamos, así que te animo a perseguirlo con ahínco. Merece la pena.
 
 ## El lenguaje del procesador
 <a title="By SimonTrew (Own work) [Public domain or Public domain], via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File%3A3700PunchCard2.jpg">
