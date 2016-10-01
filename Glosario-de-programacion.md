@@ -59,14 +59,14 @@ Por ejemplo, en:
 La palabra `edad` es el identificador que se ha inventado para dar nombre a la variable que se utiliza para guardar la edad de un personaje. 
 * **Operadores**:
 Tienen, como las palabras clave, un significado específico dentro del lenguaje pero además, como su nombre indica, realizan operaciones sobre uno o más valores y producen como resultado otro valor.
-Ejemplos: `+`, `-`, `.`, ...
+Ejemplos: `+`, `-`, `.`, ...  
 No tienen por qué corresponderse con una operación matemática o lógica: Por ejemplo, el `.` cuando se encuentra entre un identificador de objeto y otro de variable, sirve para obtener el valor de la variable de ese nombre dentro de dicho objeto:
 
   ```
   Debug.Log(player.name);
   ```
 * **Literales**:
-Son símbolos que sirven para crear valores *al vuelo*. Los números y las cadenas de texto cuado se escriben explícitamente en un programa, son literales:
+Son símbolos que sirven para crear valores *al vuelo*. Los números y las cadenas de texto, cuando se escriben explícitamente en un programa, son literales:
 Ejemplos: `"Hola mundo"`, `5`, `3.1415F`, ...
 
 * **Separadores**:
