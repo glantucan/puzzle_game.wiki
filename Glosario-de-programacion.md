@@ -53,7 +53,7 @@ Palabra clave (Ver explicación en [Símbolo](#símbolo-token)).
 
 
 ### Referencia
-Ver [Valores y referencias](#valores-y-referencias)).
+(Ver [Valores y referencias](#valores-y-referencias)).
 
 ## S 
 
@@ -93,7 +93,7 @@ Ejemplos: `;`, `,`, `{`, `}`, ...
 ## T 
 
 ### Tipo de variable
-Determina el [tipo de valores](#tipo-de-valor) que se pueden asignar a una variable. Aunque en C# no es necesario especificarlo en la sentencia de declaración de la variable, conviene hacerlo, porque asé el compilador nos alertará cuando estemos intentando asignar un valor que no se compatible con el tipo de variable.
+Determina el [tipo de valores](#tipo-de-valor) que se pueden asignar a una variable. Aunque en C# no es necesario especificarlo en la sentencia de declaración de la variable, conviene hacerlo, porque así el compilador nos alertará cuando estemos intentando asignar un valor a un tipo de variable con el que no es compatible.
 
 Cuando el valor de una variable es [primitivo](#valor-primitivo) la variable contiene una copia del valor.
 Cuando el valor de una variable *es un objeto* en realidad lo que contiene la variable es una [referencia](#referencia) a ese objeto. 
@@ -107,7 +107,7 @@ La mayoría de los valores predefinidos se pueden expresar de forma literal (`"H
 El programador también puede crear sus propios tipos de valor. La forma más habitual de hacerlo es crear una [clase](#clase). La clase estará compuesta de [propiedades](#propiedad) de tipos predefinidos u otros tipos creados por el programador y métodos o funciones que especifican las operaciones que se pueden realizar con los valores de este nuevo tipo. 
 
 
-Por otro lado los tipos de valor se clasifican en **tipos valor** y **tipos referencia** (Ver [Valores y Referencias](#valor-y-referencia)). Esta distinción es muy importante porque afecta a como se comportan al copiarlos o pasarlos como argumento de una función.
+Por otro lado los tipos de valor se clasifican en **tipos valor** y **tipos referencia** (Ver [Valores y Referencias](#valores-y-referencias)). Esta distinción es muy importante porque afecta a como se comportan al copiarlos o pasarlos como argumento de una función.
 
 
 ### Tipos predefinidos
@@ -127,8 +127,6 @@ Son los tipos de valor más simples que se pueden utilizar en un programa (núme
 * Lógica (se usan sobre todo en condicionales):
   * `bool`:  
   Sólo puede expresar dos valores: `true` (verdadero) y `false` (falso).
-  
-
 
 
 
