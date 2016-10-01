@@ -144,8 +144,13 @@ Los valores se clasifican en [tipos](#tipo-de-valor).
 
 
 ### Valores y Referencias
-Cuando distinguimos entre *valores* y *referencias* nos referimos a que un valor es el dato en sí que se está almacenando en la memoria y una referencia es un enlace o puntero al dato. Por defecto hay ciertos tipos de valor que siempre serán valores, mientras que para otros siempre manejaremos una referencia al valor propiamente dicho.
+Cuando distinguimos entre *valores* y *referencias* nos referimos a que un valor es el dato en sí que se está almacenando en la memoria y una referencia es un enlace o puntero al dato. Por defecto, hay ciertos tipos de valor que siempre serán *tipo-valor*, mientras que otros siempre serán *tipo-referencia* y cuando lo almacenemos en una variable estaremos, en realidad, guardando un enlace dicho valor.
 
+Son de *tipo-valor* todos los tipos predefinidos en C# que veremos en el curso.
+
+Son de *tipo-referencia* la mayoría de los [objetos](#objeto) (siempre que sean [instancias](#instancia) de una [clase](#clase)).
+
+#### Diferencias entre valor y referencia.
 Los valores *tipo-valor* se copian al asignarlos a una variable. Por ejemplo:
 ```cs
 int a = 5;
