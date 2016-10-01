@@ -17,7 +17,7 @@ Probablemente lo que sigue te parezca muy abstracto pero, aunque no lo entiendas
 <img align="left" width="256" src="https://upload.wikimedia.org/wikipedia/commons/3/3a/3700PunchCard2.jpg" > </a>Los ordenadores entienden ceros y unos. Los humanos no.
 Nosotros necesitamos lenguajes que se denominan de *alto nivel* para convertir las ideas complejas que tenemos acerca de un programa en un programa en sí. Escribir esas ideas con ceros y unos es posible, así se escribieron los primeros programas, porque eran mucho más sencillos. Pero escribir cualquiera de los programas actuales en lenguaje binario llevaría décadas de desarrollo.
 
-Por eso se inventaron los compiladores, cuya función principal es traducir entre los lenguajes de alto nivel y el lenguaje binario que entienden los procesadores. <img align="right" width="256" src="http://i.imgur.com/W2mrf8k.jpg">
+Por eso se inventaron los compiladores, cuya función principal es traducir entre los lenguajes de alto nivel y el lenguaje binario que entienden los procesadores. 
 
 Es importante que entiendas, al menos a un nivel básico, como funcionan. Ese conocimiento te permitirá comprender algunas de las reglas básicas más importantes a la hora de evitar errores de compilación.
 
