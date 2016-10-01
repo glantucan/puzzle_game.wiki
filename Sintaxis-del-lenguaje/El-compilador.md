@@ -33,3 +33,5 @@ El símil no es perfecto, pero aquí el compilador identifica las estructuras b�
 Por último, podemos comparar un programa en su conjunto con una obra literaria. Un escritor utilizará numerosos recursos estilísticos para construir la trama de su novela: descripciones, diálogos, metáforas, elipsis, etc. El equivalente a estos recursos de expresión son lo que llamamos estructuras de programación: Condicionales, bucles, funciones, clases y objetos, etc.
 
 Los tres niveles están interrelacionados y no es fácil entender uno sin conocer los otros. Así que te recomiendo que hagas una primera lectura sin pararte demasiado. Cuando llegues al final tendrás una imagen global que te permitirá rellenar las lagunas que hayan quedado en una segunda lectura.
+
+![](http://i.imgur.com/Her5EV6.gif)
