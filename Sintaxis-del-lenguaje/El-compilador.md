@@ -7,7 +7,7 @@ Estos textos pretenden que entiendas por qué este señor tiene que ser tan impl
 No hace falta tener todos estos conceptos claros para empezar a programar. Igual que no hace falta saber que es un complemento indirecto para empezar a hablar e incluso escribir. Sin embargo, a medida que avanzamos y queremos  hacer programas más complejos veremos que estamos limitados sin todos estos conceptos, igual que lo está un guionista que no sabe escribir buenos diálogos o utilizar una elipsis cuando es apropiado.
 
 Probablemente lo que sigue te parezca muy abstracto pero, aunque no lo entiendas todo, es importante que lo intentes. Es más como, sé que probablemente no lo consigas a la primera, te pido que lo leas una vez, lo dejes reposar, y después de un tiempo practicando con Unity, vuelvas a leerlo, verás que entiendes más cosas que la primera vez. 
-
+<img align="left" width="650" src="http://i.giphy.com/3o72F7RrTPW6jymXew.gif">
 Hay conceptos que cuesta trabajo entender de una sola vez. Pero poco a poco van calando, y sólo después de volver a la carga varias veces dejan de resistirse. Algo hace click en nuestro cerebro y de repente entendemos un montón de cosas que no entendíamos antes. Es ese momento "Eureka!" el que los programadores más disfrutamos, así que te animo a perseguirlo con ahínco. Merece la pena.
 
 ## El lenguaje del procesador
@@ -33,4 +33,4 @@ Por último, podemos comparar un programa en su conjunto con una obra literaria.
 
 Los tres niveles están interrelacionados y no es fácil entender uno sin conocer los otros. Así que te recomiendo que hagas una primera lectura sin pararte demasiado. Cuando llegues al final tendrás una imagen global que te permitirá rellenar las lagunas que hayan quedado en una segunda lectura.
 
-<img  width="600" align="center" src="http://i.giphy.com/xT8qB3CNXEP6uK1S4o.gif" />
+<img  width="650" align="center" src="http://i.giphy.com/xT8qB3CNXEP6uK1S4o.gif" />
