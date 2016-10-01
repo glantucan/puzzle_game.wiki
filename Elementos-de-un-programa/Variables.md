@@ -14,8 +14,6 @@ Para definir una variable hay que especificar su **tipo** y un identificador o n
 
 Cuando asignemos un valor a una variable (ver más adelante) el tipo de valor y el tipo definido para la variable deben coincidir.
 
-En muchos lenguajes, C# entre ellos, es necesario especificar el tipo de la variable al definirla. En estos lenguajes, que se dice que son de *tipado fuerte*, el compilador realiza una serie de chequeos previos que permiten localizar bugs relacionados con el tipo de las variables antes de ejecutar el programa. 
-
 ## Dar valor a una variable
 
 Para dar valor a una variable debemos utilizar el operador asignación: `=`.
@@ -27,7 +25,7 @@ strength = 8.75F;
 name = "Gordon Freeman";
 ```
 Algunos tipos de valor, requieren del uso de un modificador para expresar claramente que son de ese tipo. 
-El tipo numérico `float`es uno de ellos (práctimente el único que vamos a usar con esta peculiaridad). Para expresar que un número es de tipo `float` debemos incluir una F mayúscula o una f minúscula al final del número.
+El tipo numérico `float` es uno de ellos (prácticamente el único que vamos a usar con esta peculiaridad). Para expresar que un número es de tipo `float` debemos incluir una `F` mayúscula o una `f` minúscula al final del número.
 
 El valor de una variable puede ser modificado en cualquier lugar del programa (siempre que dicho lugar esté dentro del *ámbito de la variable*. Ver más adelante), simplemente asignándoles otro valor:
 ```cs
