@@ -34,4 +34,4 @@ Por último, podemos comparar un programa en su conjunto con una obra literaria.
 
 Los tres niveles están interrelacionados y no es fácil entender uno sin conocer los otros. Así que te recomiendo que hagas una primera lectura sin pararte demasiado. Cuando llegues al final tendrás una imagen global que te permitirá rellenar las lagunas que hayan quedado en una segunda lectura.
 
-![](https://s-media-cache-ak0.pinimg.com/originals/40/f4/a5/40f4a53b243411e246d7af7e24160e51.gif)
+![](https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif)
