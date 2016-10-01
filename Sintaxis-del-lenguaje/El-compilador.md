@@ -1,5 +1,5 @@
 
-<img align="left"  width="440" src="http://i.imgur.com/xG4aJpY.gif" > <img align="right" width="250" src="http://i.imgur.com/kPC67v2.gif" >  
+<img align="left"  width="430" src="http://i.imgur.com/xG4aJpY.gif" > <img align="right" width="250" src="http://i.imgur.com/kPC67v2.gif" >  
 
 
 Ahora que ya has tecleado tus primeros programas en C# para Unity, el compilador para ti debe de ser ese señor implacable y molesto que te impide avanzar en tu programa cuando encuentra un error y que además no te da muchas pistas de que es lo que tienes que arreglar.
