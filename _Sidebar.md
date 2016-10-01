@@ -1,6 +1,6 @@
 * [Sintaxis del lenguaje C#]()
   * [Qué es un programa. El compilador]()
-  * [Sentencias y expresiones]()
+  * [Sentencias y expresiones](./Sentencias)
   * [Tokens o símbolos. Palabras, signos de puntuación](./Tokens)
   * [Estructuras de programación básicas]()
     * [Variables](./Variables)
