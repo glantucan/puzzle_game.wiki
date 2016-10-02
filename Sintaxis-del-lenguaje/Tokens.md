@@ -111,7 +111,7 @@ Fíjate en la diferencia a la hora de visualizar esto en los dos ejemplos que si
 		
 	}
 	```
-<img align="right" width="256" src="http://i.imgur.com/67khths.gif" >Posiblemente no comprendas algunas palabras clave e identificadores en el código anterior, pero se puede leer y entender como está organizado. 
+<img align="right" title="Spotting the missing parenthesis right away" width="256" src="http://i.imgur.com/67khths.gif" >Posiblemente no comprendas algunas palabras clave e identificadores en el código anterior, pero se puede leer y entender como está organizado. 
 Usar tabuladores, líneas en blanco y espacios de forma inteligente ayuda a organizar visualmente nuestro código de forma que sea más fácil entender su estructura y encontrar cualquier fallo que podamos cometer al momento.
 <br>
 Sin embargo, si no seguimos las recomendaciones de tabulación podría acabar pareciéndose a lo siguiente:
