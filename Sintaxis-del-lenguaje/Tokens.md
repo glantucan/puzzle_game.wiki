@@ -111,7 +111,7 @@ Fíjate en la diferencia a la hora de visualizar esto en los dos ejemplos que si
 		
 	}
 	```
-<img align="right" title="Spotting the missing parenthesis right away" width="256" src="http://i.imgur.com/67khths.gif" >Posiblemente no comprendas algunas palabras clave e identificadores en el código anterior, pero se puede leer y entender como está organizado. 
+<img align="left" title="Spotting the missing parenthesis right away" width="256" src="http://i.imgur.com/67khths.gif" >Posiblemente no comprendas algunas palabras clave e identificadores en el código anterior, pero se puede leer y entender como está organizado. 
 Usar tabuladores, líneas en blanco y espacios de forma inteligente ayuda a organizar visualmente nuestro código de forma que sea más fácil entender su estructura y encontrar cualquier fallo que podamos cometer al momento.
 <br>
 Sin embargo, si no seguimos las recomendaciones de tabulación podría acabar pareciéndose a lo siguiente:
@@ -157,7 +157,7 @@ Sin embargo, si no seguimos las recomendaciones de tabulación podría acabar pa
 			selectedWeaponControl.setTarget(target);}
 			}
 	```
-<img align="left" width="256" src="http://i.imgur.com/PnrJWLD.gif" title="Looking for the missing parenthesis">Este código compila exactamente igual que el anterior, pero sería mucho más difícil detectar un error de llaves si lo hubiera. Este tipo de error nos puede hacer perder muchas horas delante de la pantalla, sobre todo si empezamos a cambiar cosas al azar en el programa esperando dar milagrosamente con la combinación correcta de caracteres.
+<img align="right" width="256" src="http://i.imgur.com/PnrJWLD.gif" title="Looking for the missing parenthesis">Este código compila exactamente igual que el anterior, pero sería mucho más difícil detectar un error de llaves si lo hubiera. Este tipo de error nos puede hacer perder muchas horas delante de la pantalla, sobre todo si empezamos a cambiar cosas al azar en el programa esperando dar milagrosamente con la combinación correcta de caracteres.
 
 
 <br>
