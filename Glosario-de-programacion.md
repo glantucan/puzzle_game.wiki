@@ -60,7 +60,7 @@ Palabra clave (Ver explicación en [Símbolo](#símbolo-token)).
 ### Sentencia (*Sentence*):
 
 ### Símbolo (*Token*)
-Los símbolos son los elementos más pequeños que se utilizan en un lenguaje de programación y que tienen significado. Son el equivalente de las palabras en los lenguajes humanos.
+Los símbolos son los elementos más pequeños que el compilador entiende de un lenguaje de programación y que tienen significado para él. Son el equivalente de las palabras y los signos de puntuación en los lenguajes humanos.
 Se clasifican en:
 * **Palabras clave**:  
 Son palabras que ya tienen significado específico dentro del lenguaje y no pueden ser utilizadas para nada más que lo predefinido (no se pueden usar como variables o nombres de función).
