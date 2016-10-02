@@ -157,7 +157,7 @@ Sin embargo, si no seguimos las recomendaciones de tabulación podría acabar pa
 			selectedWeaponControl.setTarget(target);}
 			}
 	```
-<img align="right" width="256" src="http://i.imgur.com/PnrJWLD.gif" >Este código compila exactamente igual que el anterior, pero sería mucho más difícil detectar un error de llaves si lo hubiera. Este tipo de error nos puede hacer perder muchas horas delante de la pantalla, sobre todo si empezamos a cambiar cosas al azar en el programa esperando dar milagrosamente con la combinación correcta de caracteres.
+<img align="right" width="256" src="http://i.imgur.com/PnrJWLD.gif" tutle="Looking for the missing parenthesis">Este código compila exactamente igual que el anterior, pero sería mucho más difícil detectar un error de llaves si lo hubiera. Este tipo de error nos puede hacer perder muchas horas delante de la pantalla, sobre todo si empezamos a cambiar cosas al azar en el programa esperando dar milagrosamente con la combinación correcta de caracteres.
 
 
 <br>
