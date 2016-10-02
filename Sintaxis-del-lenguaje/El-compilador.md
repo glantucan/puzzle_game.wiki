@@ -10,14 +10,14 @@ Probablemente lo que sigue te parezca muy abstracto pero, aunque no lo entiendas
 
   <img width="675" src="http://i.giphy.com/3o72F7RrTPW6jymXew.gif">
 
-Hay conceptos que cuesta trabajo entender de una sola vez. Pero poco a poco van calando, y sólo después de volver a la carga varias veces dejan de resistirse. Algo hace click en nuestro cerebro y de repente entendemos un montón de cosas que no entendíamos antes. Es ese momento "Eureka!" el que los programadores más disfrutamos, así que te animo a perseguirlo con ahínco. Merece la pena.
+
 
 ## El lenguaje del procesador
 <a title="By SimonTrew (Own work) [Public domain or Public domain], via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File%3A3700PunchCard2.jpg">
 <img align="left" width="256" src="https://upload.wikimedia.org/wikipedia/commons/3/3a/3700PunchCard2.jpg" > </a>Los ordenadores entienden ceros y unos. Los humanos no.
 Nosotros necesitamos lenguajes que se denominan de *alto nivel* para convertir las ideas complejas que tenemos acerca de un programa en un programa en sí. Escribir esas ideas con ceros y unos es posible, así se escribieron los primeros programas, porque eran mucho más sencillos. Pero escribir cualquiera de los programas actuales en lenguaje binario llevaría décadas de desarrollo.
 
-Por eso se inventaron los compiladores, cuya función principal es traducir entre los lenguajes de alto nivel y el lenguaje binario que entienden los procesadores.
+Por eso se inventaron los compiladores, cuya función principal es traducir entre los lenguajes de alto nivel y el lenguaje binario que entienden los procesadores. <img align="right" width="256" src="http://i.imgur.com/W2mrf8k.jpg">
 
 Es importante que entiendas, al menos a un nivel básico, como funcionan. Ese conocimiento te permitirá comprender algunas de las reglas básicas más importantes a la hora de evitar errores de compilación.
 
@@ -36,3 +36,5 @@ Por último, podemos comparar un programa en su conjunto con una obra literaria.
 Los tres niveles están interrelacionados y no es fácil entender uno sin conocer los otros. Así que te recomiendo que hagas una primera lectura sin pararte demasiado. Cuando llegues al final tendrás una imagen global que te permitirá rellenar las lagunas que hayan quedado en una segunda lectura.
 
 <img  width="675" src="http://i.giphy.com/xT8qB3CNXEP6uK1S4o.gif" />
+
+Hay conceptos que cuesta trabajo entender de una sola vez. Pero poco a poco van calando, y sólo después de volver a la carga varias veces dejan de resistirse. Algo hace *click* en nuestro cerebro y de repente entendemos un montón de cosas que no entendíamos antes. Es ese momento "Eureka!" el que los programadores más disfrutamos, así que te animo a perseguirlo con tesón. Merece la pena.
