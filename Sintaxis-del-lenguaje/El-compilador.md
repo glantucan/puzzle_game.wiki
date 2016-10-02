@@ -4,9 +4,9 @@
 Ahora que ya has tecleado tus primeros programas en C# para Unity, el compilador para ti debe de ser ese señor implacable y molesto que te impide avanzar en tu programa cuando encuentra un error y que además no te da muchas pistas de que es lo que tienes que arreglar.
 Estos textos pretenden que entiendas por qué este señor tiene que ser tan implacable y críptico en sus mensajes, y que entendiendo sus razones, escribas mejores programas que tengan más probabilidades de obtener su aprobación.
 
-No hace falta tener todos estos conceptos claros para empezar a programar. Igual que no hace falta saber que es un complemento indirecto para empezar a hablar e incluso escribir. Sin embargo, a medida que avanzamos y queremos  hacer programas más complejos veremos que estamos limitados sin todos estos conceptos, igual que lo está un guionista que no sabe escribir buenos diálogos o utilizar una elipsis cuando es apropiado.
+No hace falta tener todos estos conceptos claros para empezar a programar. Igual que no hace falta saber que es un complemento indirecto para empezar a hablar e incluso escribir en castellano. Sin embargo, a medida que avanzamos y queremos  hacer programas más complejos veremos que estamos limitados sin todos estos conocimientos, igual que lo está un guionista que no sabe escribir buenos diálogos o utilizar una elipsis cuando es apropiado.
 
-Probablemente lo que sigue te parezca muy abstracto pero, aunque no lo entiendas todo, es importante que lo intentes. Es más como, sé que probablemente no lo consigas a la primera, te pido que lo leas una vez, lo dejes reposar, y después de un tiempo practicando con Unity, vuelvas a leerlo, verás que entiendes más cosas que la primera vez. 
+Probablemente lo que sigue te parezca muy abstracto pero, aunque no lo entiendas todo, es importante que lo intentes. Es más, como sé que probablemente no lo consigas a la primera, te pido que lo leas una vez, lo dejes reposar, y después de un tiempo practicando con Unity, vuelvas a leerlo, verás que entiendes más cosas que la primera vez. 
 
   <img width="675" src="http://i.giphy.com/3o72F7RrTPW6jymXew.gif">
 
