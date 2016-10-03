@@ -54,7 +54,7 @@ Llamamos sentencia a una orden completa que le damos a un programa. Normalmente 
 	}
 	```
 3. Los bloques de código siempre han de estar delimitados por llaves.  
-Se consideran bloques de código las *clases*, las *funciones*, los *bucles*, los *condicionales* y otras estructuras que probablemente no veamos este curso, como las *estructuras* o las *enumeraciones*.
+Se consideran bloques de código las *clases*, las *funciones*, los *bucles*, los *condicionales* y otros bloques que probablemente no veamos este curso, como las *estructuras* o las *enumeraciones*.
 4. Algunos de estos bloques de código se pueden anidar unos dentro de otros, por lo que es muy importante abrir y cerrar las llaves correctamente para que el compilador no se vuelva loco. 
 5. Al escribir anidar bloques de código es fundamental utilizar los tabuladores inteligentemente para marcar qué bloques van dentro de otros bloques.  
 Las sentencias dentro de un bloque deben comenzar un tabulador a la derecha de su sentencia de comienzo de bloque (sea una clase, función, bucle o condicional).
@@ -82,7 +82,7 @@ Fíjate en la diferencia a la hora de visualizar esto en los dos ejemplos que si
 			Vector3 targetPosition;
 			if (enemy != null) {
 				speed = this.runningSpeed;
-				targetPosition = enemy.transfrom.position;
+				targetPosition = this.enemy.transfrom.position;
 				launchRocket(this.enemy);
 			else {
 				targetPosition = Random.insideUnitSphere * 5F;
@@ -133,7 +133,7 @@ Sin embargo, si no seguimos las recomendaciones de tabulación podría acabar pa
 			Vector3 targetPosition;
 			if (enemy != null) {
 		speed = this.runningSpeed;
-			targetPosition = enemy.transfrom.position;
+			targetPosition = this.enemy.transfrom.position;
 			launchRocket(this.enemy);
 		else {
 			targetPosition = Random.insideUnitSphere * 5F;
