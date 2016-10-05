@@ -9,7 +9,7 @@ Un ***trigger***, en cambio, no es sólido, deja que los objetos lo atraviesen y
 
 Por tanto, la principal diferencia entre *colliders* y *triggers* es que los primeros son sólidos y no pueden atravesar a otros colliders y los segundos son como  fantasmas que pueden atravesar y ser atravesados por otros colliders y triggers.  
 
-En Unity, *colliders *y *triggers* se añaden utilizando el componente *Collider*. Para que un collider se convierta en un trigger hay que marcar la casilla *isTrigger* del componente en el inspector.
+En Unity, *colliders* y *triggers* se añaden utilizando el componente *Collider*. Para que un collider se convierta en un trigger hay que marcar la casilla *isTrigger* del componente en el inspector.
 
 
 ![](https://www.filepicker.io/api/file/E619AcI9R0m0R5iRj6jw) **Collider**<br>  
