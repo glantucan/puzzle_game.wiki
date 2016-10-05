@@ -30,9 +30,9 @@ void OnCollisionEnter(Collision col) {
 El objecto recibido como parámetro en las funciones evento es siempre un `Collision`. Es importante que conozcas bien la información que llega en ese objeto: puedes ver que propiedades tiene [aquí]( https://docs.unity3d.com/ScriptReference/Collision.html)
 
 ### Cuando usar un *trigger*
-Cuando queremos detectar si un gameObject entra en una determinada zona, y que nuestro programa actue en consecuencia, pero queremos que la zona la que ponemos el trigger pueda ser atravesada por otros gameobjects. 
+Cuando queremos detectar si un gameObject entra en una determinada zona y que nuestro programa actue en consecuencia, pero queremos que la zona en la que ponemos el trigger pueda ser atravesada por otros gameobjects. 
  
-Para detectar cuando esto ocurre deberemos utilizar en este caso los eventos `OnTriggerEnter`, `OnTriggerStay` u `OnTriggerExit`. Por ejemplo:
+Para detectar cuando esto ocurre deberemos utilizar los eventos `OnTriggerEnter`, `OnTriggerStay` u `OnTriggerExit`. Por ejemplo:
 ```cs
 void OnTriggerEnter(Collider otherCol) {
   Debug.Log(otherCol.name + " has entered the trigger zone of " + this.name);	
