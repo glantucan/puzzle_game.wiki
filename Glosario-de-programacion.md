@@ -10,10 +10,27 @@
 
 ## E
 
-### Expresión (*Expression*):
-
+### Expresión (*Expression*): 
+Una expresión es un conjunto de valores, variables, operadores y/o funciones que expresan otro valor, después de ser evaluada.
+Ejemplos: `5+4`, `vida - daño`, `dañoBase + Mathf.Range(1, 5)`, `gameObject.GetComponent<Collider>()`
+Las [sentencias](#sentencia) suelen estar compuestas por expresiones. 
 
 ## F
+### Función
+(En los lenguajes basados en clases, como C#, también se les llama métodos).
+
+En esencia, son bloques de código a los que se les pone nombre. Este nombre nos permite ejecutar ese bloque de código desde cualquier lugar del código de la clase (también desde fuera de la misma si se ha definido como pública).
+```cs
+void createBullet() {
+	GameObject bulletInstance = Object.Instantiate(bulletPrefab);
+	bulletInstance.transform.position = this.transform.position;
+	Mover bulletMover = bulletInstance.GetCOmponent<Mover>();
+	bulletMover.release();
+}
+```
+La llamada a la función se puede repetir tantas veces como se necesite. Esto hace de las funciones una de las herramientas más utilizadas para evitar repetir código.
+>Habiendo definido la función del ejemplo anterior podemos ejecutarla en cualquier parte de la misma clase escribiendo
+
 
 ## G 
 
@@ -37,6 +54,8 @@ Palabra clave (Ver explicación en [Símbolo](#símbolo-token)).
 (Ver explicación en [Símbolo](#símbolo-token)).
 
 ## M 
+### Método
+Son las [funciones](#funcion) que definen los comportamientos y acciones posibles de las instancias de una clase. En C# se puede considerar sinónimo de [función](#funcion).
 
 ## N 
 
@@ -58,6 +77,7 @@ Palabra clave (Ver explicación en [Símbolo](#símbolo-token)).
 ## S 
 
 ### Sentencia (*Sentence*):
+Una sentencia de un programa es una orden explícita al programa que puede estar compuesta por una o más [expresiones](#expresion), una definición de variable, etc. y que acaba en punto y coma. 
 
 ### Símbolo (*Token*)
 Los símbolos son los elementos más pequeños que el compilador entiende de un lenguaje de programación y que tienen significado para él. Son el equivalente de las palabras y los signos de puntuación en los lenguajes humanos.

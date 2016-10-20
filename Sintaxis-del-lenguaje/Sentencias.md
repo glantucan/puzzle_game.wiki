@@ -1,8 +1,8 @@
-## Sentencias de un programa. Los tornillos poleas y engranajes de un programa
+## Sentencias y expresiones de un programa.
 
+Una vez que el compilador ha identificado los [símbolos](./Tokens.md) pasa a la identificación de otro tipo de patrones en otro nivel de abstracción. Este nivel de abstracción equivaldría a la identificación de las oraciones con su sujeto y su predicado en un texto en castellano.
 
-
-Aunque cada lenguaje tiene reglas propias, todos tienen muchas en común, especialmente en cuanto a las piezas básicas con las que se construyen. En concreto, hay una jerarquía que siguen todos los lenguajes. En el nivel más básico la estructura jerárquica de un programa es como sigue:
+En este nivel de abstracción se establece una jerarquía que permite reconstruir el programa a unos elementos diferentes, menos atómicos y más relacionales. La jerarquía que pretende construir el compilador en esta fase tiene la siguiente estructura:
 
 ***Programa > Sentencias > Expresiones > Operandos y Operadores***
 
