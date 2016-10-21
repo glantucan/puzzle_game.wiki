@@ -13,7 +13,7 @@
 ### Expresión (*Expression*): 
 Una expresión es un conjunto de valores, variables, operadores y/o funciones que expresan otro valor, después de ser evaluada.
 Ejemplos: `5+4`, `vida - daño`, `dañoBase + Mathf.Range(1, 5)`, `gameObject.GetComponent<Collider>()`
-Las [sentencias](#sentencia) suelen estar compuestas por expresiones. 
+Las [sentencias](#sentencia-sentence) suelen estar compuestas por expresiones. 
 
 ## F
 ### Función
@@ -21,7 +21,7 @@ Las [sentencias](#sentencia) suelen estar compuestas por expresiones.
 
 En esencia, son bloques de código a los que se les pone nombre. Este nombre nos permite ejecutar ese bloque de código desde cualquier lugar del código de la clase (también desde fuera de la misma si se ha definido como pública).
 ```cs
-void createBullet() {
+void CreateBullet() {
 	GameObject bulletInstance = Object.Instantiate(bulletPrefab);
 	bulletInstance.transform.position = this.transform.position;
 	Mover bulletMover = bulletInstance.GetCOmponent<Mover>();
@@ -29,9 +29,58 @@ void createBullet() {
 }
 ```
 La llamada a la función se puede repetir tantas veces como se necesite. Esto hace de las funciones una de las herramientas más utilizadas para evitar repetir código.
->Habiendo definido la función del ejemplo anterior podemos ejecutarla en cualquier parte de la misma clase escribiendo
+>Habiendo definido la función del ejemplo anterior podemos ejecutarla en cualquier parte de la misma clase escribiendo:
+```cs
+CreateBullet();
+```
+Cada vez que incluyamos esta línea de código en el programa se ejecutará el cídigo dentro del bloque de la función, creando una nueva bala.
 
+Las funciones pueden recibir información a través de parámetros. Esto permite enviar valores y referencias a la misma en el momento de su invocación. 
+Ejemplo:
+```cs
+void CreateEnemy(GameObject enemyPrefab, Vector3 position) {
+	GameObject enemyInstance = Object.Instantiate(enememyPrefab);
+	enemyInstance.transform.position = position;
+	EnemyAI enemyBrain = enemyBrain.GetCOmponent<EnemyAI>();
+	enemyBrain.searchPlayer();
+}
+```
+Esta función permite crear enemigos de un tipo y en una posición concretos que serán especificados al llamar a la función:
+```cs
+this.CreateEnemy(bigBossPrefab, new Vector3(10F, 0F, -10F));
+```  
 
+Los parámetros (`enemyPrefab` y `position` en el ejemplo) son variables locales de la función.  A diferencia de las variables normales, a las que se les asigna valores usando el operador de asignación `=`, sus valores se toman de la instrucción de llamada a la función. Serán los que se incluyan entre los paréntesis y en el mismo orden en el que se especifiquen. Así, al llamar a la función de esta manera.
+```cs
+this.CreateEnemy(bigBossPrefab, new Vector3(10F, 0F, -10F));
+```  
+es como si hubieramos hecho al mismo tiempo:
+```cs
+enemyPrefab = bigbossPrefab;
+position = new Vector3(10F, 0F, -10F);
+```
+Para que todo funcione correctamente los tipos de los valores que se pasan a la función y los de los parámetros definidos en la declaración de la misma deben coincidir.
+
+Las funciones con parámetros permiten hacer una función más versátil, más abstracta, porque podremos reutilizarla en más ocasiones pasándole diferentes valores para sus parámetros.
+
+Las funciones también pueden devolver un valor. Esto es útil cuando el bloque de código de la misma calcula o produce un valor que necesitamos utilizar para otra cosa después de llamar a la función:
+```cs
+float CalculateDamage(DamageControl attacker, LifeManager victim) {
+	float attack = (attacker.strength + attacker.currentWeapon) * attacker.accumulatedAttackBonus;
+	float defense = (victim.strength + victim.armor + victim.weaponParry) *
+					victim.accumulatedDefenseBonus;
+	float totalDamage = attackDamage - defense;
+	return totalDamage;
+}
+```
+Lo que hace que la función devuelva el valor total del daño es su última instrucción que empieza con la palabra clave `return`. Para que no haya errores de compilación el tipo del valor devuelto debe coincider con el tipo de retorno (`float` en este caso) especificado delante del nombre de la función.
+**Cuidado** cualquier instrucción detras de la que contiene el `return` no se ejecutará. `return` devuelve el control al lugar desde el que se llamó a la función.
+Fíjate en que si una función no devuelve nada (no tieneinstrucción `return`)  
+Este tipo de funciones se suelen invocar de un modo ligeramente diferente, ya que normalmente querremos guardar el valor que devuelven en una variable o utilizarlo directamente en otro cálculo:
+```cs
+float damageTaken = this.CalculateDamage(enemy, this.life);
+this.life.lifePoints = this.life.takenDamage - damageTaken;
+``` 
 ## G 
 
 ## H 
